@@ -1,1 +1,1 @@
-# house-of-curiosites
+# House-Of-Curiosities
