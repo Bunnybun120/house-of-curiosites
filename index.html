@@ -9730,7 +9730,14 @@ body[data-house-theme="observatory"] #house #about .pinboard .pin b {
  new MutationObserver(boot).observe(document.documentElement,{childList:true,subtree:true});
 })();
 </script>
-
+<style>
+@media (min-width: 1101px) {
+  #house .house-left-stack > .side {
+    position: static !important;
+    top: auto !important;
+  }
+}
+</style>
 </body>
 </html>
 
